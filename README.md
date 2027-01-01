@@ -887,6 +887,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/raj-jondhale/leetcode_daily_problem/tree/master/0074-search-a-2d-matrix) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/raj-jondhale/leetcode_daily_problem/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/raj-jondhale/leetcode_daily_problem/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
+| [0278-first-bad-version](https://github.com/raj-jondhale/leetcode_daily_problem/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/raj-jondhale/leetcode_daily_problem/tree/master/0287-find-the-duplicate-number) |
 | [0611-valid-triangle-number](https://github.com/raj-jondhale/leetcode_daily_problem/tree/master/0611-valid-triangle-number) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/raj-jondhale/leetcode_daily_problem/tree/master/0744-find-smallest-letter-greater-than-target) |
@@ -1105,4 +1106,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/raj-jondhale/leetcode_daily_problem/tree/master/3737-count-subarrays-with-majority-element-i) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/raj-jondhale/leetcode_daily_problem/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
